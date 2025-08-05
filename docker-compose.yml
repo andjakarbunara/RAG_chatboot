@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  chatbot:
+    build: .
+    container_name: rag_chatbot
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chatbot.db:/app/chatbot.db                  
+      - ./knowledge_base:/app/knowledge_base          
+    restart: always
+
+
+    

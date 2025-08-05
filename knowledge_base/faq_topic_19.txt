@@ -1,0 +1,45 @@
+Q: Who had the first American Idol showing?
+A: Fox
+
+Q: How is the problem solved by the PC itself, and why is this helpful?
+A: it will not take a "time slice" until the event it is waiting for has occurred. This frees up time for other programs to execute
+
+Q: What traditional way of getting around is near the more specialized way?
+A: Ted Stevens Anchorage International Airport
+
+Q: What was created prior to 1950?
+A: Hampshire County Council
+
+Q: What shouldn't one do the words from other languages?
+A: English actual should not be confused with
+
+Q: what was the second to last group mentioned?
+A: Gang of Four
+
+Q: what is the second faith mentioned?
+A: Nestorian Christianity
+
+Q: what is the name of the second artist mentioned?
+A: Carl Orff
+
+Q: What groups came from a Republican separation?
+A: The former became the Whig Party and the latter became the Democratic Party
+
+Q: Who helped?
+A: Numidia
+
+Q: Where is Vancouver located?
+A: Washington
+
+Q: __ are excellent diggers, constructing burrows with one or more entrances.
+A: hamsters
+
+Q: What do you need to book if you want to fly to another location?
+A: flight
+
+Q: When was the school started?
+A: 1873
+
+Q: What party tried to draw congressional districts so that they'd get more seats in congress?
+A: Republican
+

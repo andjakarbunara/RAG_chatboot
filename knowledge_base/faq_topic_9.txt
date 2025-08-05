@@ -1,0 +1,45 @@
+Q: Where can you find mention of Mary's death?
+A: Pope Pius XII
+
+Q: What is St Aquilinus Chapel?
+A: Chapel
+
+Q: Who produces less than 15% of the meat?
+A: European Union
+
+Q: How many lakes are not entirely in the United States?
+A: four
+
+Q: What makes the wove paper special?
+A: the same density along the paper grain and across the grain
+
+Q: What is an exception to one 32 bit code representing the code point?
+A: the endianness, which varies across different platforms, affects how the code value manifests as an octet sequence
+
+Q: What was emitted from Alexandra Palace?
+A: transmissions
+
+Q: what is the first period in time mentioned?
+A: 1997
+
+Q: Which show was West a guest on very soon after the incident?
+A: The Jay Leno Show
+
+Q: What vehicle is used to provide what each system needs from the other?
+A: conductive tissues
+
+Q: What can cause negative outcomes when operating a DC motor on AC current?
+A: eddy current heating of their magnetic components
+
+Q: What Jewish populations are believed to make up approximately 26% of Jews worldwide?
+A: Sephardic and Mizrahi Jews
+
+Q: What is a key driver of evolution?
+A: ubiquitous small differences
+
+Q: what place is mentioned last?
+A: the desert
+
+Q: Where's the best place to be in the event of a storm during a game?
+A: Indira Gandhi Indoor Stadium
+
